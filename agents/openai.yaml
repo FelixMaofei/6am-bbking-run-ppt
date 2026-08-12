@@ -1,0 +1,7 @@
+interface:
+  display_name: "6AM BBKING Run PPT"
+  short_description: "生成带持久现场计时器的6AM英文串场HTML PPT"
+  brand_color: "#004165"
+  default_prompt: "Use $6am-bbking-run-ppt to validate my 6AM BBKING meeting facts, then build and verify an English-first fixed-stage offline run deck with the persistent live stopwatch."
+policy:
+  allow_implicit_invocation: true

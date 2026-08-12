@@ -1,0 +1,178 @@
+{
+  "club_name": "6AM BBKING Advanced Toastmasters Club",
+  "meeting_label": "Sample Online Meeting",
+  "meeting_format": "Standard",
+  "date": "2026-09-03",
+  "weekday": "Thu.",
+  "meeting_time": "06:00-07:00",
+  "expected_minutes": 60,
+  "timezone": "Asia/Shanghai",
+  "topic": "Small Steps, Strong Momentum",
+  "word_of_day": "Momentum",
+  "meeting_manager": "Taylor",
+  "sections": [
+    {
+      "title": "Opening",
+      "rows": [
+        {
+          "start": "06:00",
+          "activity": "SAA Opening",
+          "duration": 2,
+          "role_taker": "Alex",
+          "role_key": "saa"
+        },
+        {
+          "start": "06:02",
+          "activity": "President Opening",
+          "duration": 3,
+          "role_taker": "Morgan",
+          "role_key": "president"
+        },
+        {
+          "start": "06:05",
+          "activity": "Toastmaster of the Meeting",
+          "duration": 2,
+          "role_taker": "Taylor",
+          "role_key": "tom"
+        },
+        {
+          "start": "06:07",
+          "activity": "Timer Introduction",
+          "duration": 2,
+          "role_taker": "Casey",
+          "role_key": "timer"
+        },
+        {
+          "start": "06:09",
+          "activity": "Grammarian Introduction",
+          "duration": 2,
+          "role_taker": "Jordan",
+          "role_key": "grammarian"
+        },
+        {
+          "start": "06:11",
+          "activity": "Ah-Counter Introduction",
+          "duration": 2,
+          "role_taker": "Riley",
+          "role_key": "ah-counter"
+        },
+        {
+          "start": "06:13",
+          "activity": "Internal handoff",
+          "duration": 1,
+          "role_taker": "",
+          "kind": "internal_handoff",
+          "visible_on_poster": false,
+          "owner_required": false
+        }
+      ]
+    },
+    {
+      "title": "Table Topics",
+      "rows": [
+        {
+          "start": "06:14",
+          "activity": "Table Topics Introduction",
+          "duration": 2,
+          "role_taker": "Sam",
+          "role_key": "table-topics-master"
+        },
+        {
+          "start": "06:16",
+          "activity": "Table Topics",
+          "duration": 12,
+          "role_taker": "Sam",
+          "role_key": "table-topics-master"
+        },
+        {
+          "start": "06:28",
+          "activity": "Table Topics Evaluation",
+          "duration": 4,
+          "role_taker": "Jamie"
+        }
+      ]
+    },
+    {
+      "title": "Prepared Speeches",
+      "rows": [
+        {
+          "start": "06:32",
+          "activity": "Prepared Speech 1",
+          "duration": 7,
+          "role_taker": "Avery",
+          "kind": "prepared_speech",
+          "speech_index": 1,
+          "details": {
+            "title": "One Step Before Sunrise",
+            "evaluator": "Robin"
+          }
+        },
+        {
+          "start": "06:39",
+          "activity": "Prepared Speech 2",
+          "duration": 7,
+          "role_taker": "Quinn",
+          "kind": "prepared_speech",
+          "speech_index": 2,
+          "details": {
+            "title": "A Better Question",
+            "evaluator": "Drew"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Evaluations",
+      "rows": [
+        {
+          "start": "06:46",
+          "activity": "Prepared Speech Evaluation 1",
+          "duration": 3,
+          "role_taker": "Robin",
+          "kind": "prepared_speech_evaluation",
+          "speech_index": 1
+        },
+        {
+          "start": "06:49",
+          "activity": "Prepared Speech Evaluation 2",
+          "duration": 3,
+          "role_taker": "Drew",
+          "kind": "prepared_speech_evaluation",
+          "speech_index": 2
+        }
+      ]
+    },
+    {
+      "title": "Reports And Closing",
+      "rows": [
+        {
+          "start": "06:52",
+          "activity": "Grammarian Report",
+          "duration": 2,
+          "role_taker": "Jordan",
+          "role_key": "grammarian"
+        },
+        {
+          "start": "06:54",
+          "activity": "Ah-Counter Report",
+          "duration": 1,
+          "role_taker": "Riley",
+          "role_key": "ah-counter"
+        },
+        {
+          "start": "06:55",
+          "activity": "General Evaluation",
+          "duration": 3,
+          "role_taker": "Cameron"
+        },
+        {
+          "start": "06:58",
+          "activity": "President Closing",
+          "duration": 2,
+          "role_taker": "Morgan",
+          "role_key": "president"
+        }
+      ]
+    }
+  ]
+}
